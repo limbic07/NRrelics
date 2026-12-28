@@ -1,0 +1,47 @@
+name: "🔍 OCR 误识别 / 词条与预设反馈"
+description: 反馈遗物词条识别错误、新版本词条缺失、或内置流派预设建议
+title: "[OCR / Affix] "
+labels: ["ocr-affix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        若是 OCR 识别或词条拆分问题，建议在 **设置 → 开发者设置** 中开启 **OCR 调试模式**，参考 [OCR 自动采集与校对指南](https://github.com/limbic07/NRrelics/blob/master/docs/ocr-data-collection.md) 附上截图与 `sample.json` 片段，可大幅加快定位速度。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 反馈类型
+      options:
+        - OCR 词条识别错误 / 漏识别 / 断行异常
+        - 词条库缺失或游戏更新后词条变更
+        - 官方遗物 / 器皿数据异常
+        - 内置流派预设词条分级或条件建议
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本与游戏版本
+      placeholder: "NRrelics v3.1.2 / 游戏 1.03.x"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: 游戏中实际文字 vs 程序识别结果
+      placeholder: |
+        - 遗物模式：普通 / 深夜
+        - 实际词条：...
+        - 程序识别/判定结果：...
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 截图或调试样本
+      description: 请拖拽游戏内遗物详情截图，或粘贴 `debug_ocr/collections/` 下的识别信息
+      placeholder: "拖拽截图或粘贴 sample.json 关键字段"

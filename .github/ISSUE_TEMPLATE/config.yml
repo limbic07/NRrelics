@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "📦 下载最新版程序（Releases）"
+    url: https://github.com/limbic07/NRrelics/releases/latest
+    about: 反馈问题前建议先更新至最新正式版本确认问题是否已修复
+  - name: "📖 匹配规则与安全行为说明"
+    url: https://github.com/limbic07/NRrelics/blob/master/docs/relic-matching.md
+    about: 查看遗物合格判定、分组必须词条、黑名单例外与不确定性保护说明
+  - name: "🔧 OCR 调试数据采集指南"
+    url: https://github.com/limbic07/NRrelics/blob/master/docs/ocr-data-collection.md
+    about: 遇到词条误识别或仓库导航问题时，按此指南开启调试采集以便排查

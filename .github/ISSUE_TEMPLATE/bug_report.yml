@@ -1,0 +1,70 @@
+name: "🐛 问题反馈 / Bug Report"
+description: 反馈程序崩溃、OCR 识别错误、商店筛选或仓库清理异常等问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先查看 [README 常见问题](https://github.com/limbic07/NRrelics#faq)，确认已满足 16:9 画面、亮度 5、管理员权限等基础环境要求。
+
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      description: 可在程序窗口标题栏或 Releases 下载包名查看（如 v3.1.2）
+      placeholder: "v3.1.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及功能模块
+      options:
+        - 商店筛选
+        - 仓库清理
+        - 遗物管理 / 存档同步
+        - 配装优化（普通 / 深度优化）
+        - 存档管理 / 遗物规则检查
+        - 预设管理 / 综合评分
+        - 启动 / 界面显示 / 其他
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: 运行环境
+      description: 系统版本、游戏分辨率与窗口模式、游戏亮度、是否多显示器
+      placeholder: "Windows 11 / 1920x1080 无边框窗口 / 亮度 5 / 单屏 / 简体中文"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请清楚描述遇到了什么问题，以及如何复现
+      placeholder: |
+        1. 打开「仓库清理」页面，选择深夜模式、售出模式
+        2. 切回游戏后按 F10 开始
+        3. 处理到第 N 件遗物时提示……
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或截图（强烈建议提供）
+      description: 可直接粘贴日志文本或拖拽截图；若是 OCR / 导航异常，建议在「设置 → 开发者设置」开启 OCR 调试模式后附上对应样本信息。
+      placeholder: "粘贴日志或拖拽截图到此处"
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 提交前自检
+      options:
+        - label: 已确认游戏实际画面为 16:9 且游戏语言为简体中文
+        - label: 已尝试以管理员身份运行程序
+        - label: 确认上传的截图/日志不包含隐私或个人敏感信息
